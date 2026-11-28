@@ -2,8 +2,8 @@
   "archivo": "precios_captura_diaria.csv",
   "ruta_relativa": "data/bronce/precios_captura_diaria.csv",
   "algoritmo_hash": "SHA-256",
-  "hash_sha256": "92a131a71eb4ab9cd62852eddac1433a51a5a63b74d36a27af31a2447ddb17ef",
-  "tamano_bytes": 2810,
-  "timestamp_captura": "2026-11-26T22:48:42.114894+00:00",
+  "hash_sha256": "a5aa6d14ae6dc8d6ccd5c10fc28018ec87bd1fba99bcdba0c4d6294aa40c8373",
+  "tamano_bytes": 5432,
+  "timestamp_captura": "2026-11-28T16:44:11.137400+00:00",
   "fuente_origen": "sniim_gob_mx_historico_real"
 }
