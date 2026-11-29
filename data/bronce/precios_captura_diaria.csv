@@ -19,23 +19,23 @@ fecha,cultivo,central_abasto,variedad_sniim,precio_mayorista_mxn_kg,volatilidad_
 2026-11-26,Plátano Chiapas,Guadalajara,Plátano Chiapas - Primera,23.06,3.69,2.4,13.88,60.19,2026-11-26,sniim_gob_mx_cotizacion_real
 2026-11-26,Plátano Chiapas,Monterrey,Plátano Chiapas - Primera,18.33,4.75,6.54,5.01,27.33,2026-11-26,sniim_gob_mx_cotizacion_real
 2026-11-26,Plátano Chiapas,Morelia,Plátano Tabasco - Primera,16.0,1.85,2.96,6.26,39.12,2026-11-26,sniim_gob_mx_cotizacion_real
-2026-11-27,Aguacate Hass,CDMX-Iztapalapa,Aguacate Hass - Primera,34.44,3.67,4.75,0.7,2.03,2026-11-28,sniim_gob_mx_cotizacion_real
-2026-11-27,Aguacate Hass,Colima,Aguacate Hass - Primera,52.0,2.0,0.73,22.28,42.85,2026-11-28,sniim_gob_mx_cotizacion_real
-2026-11-27,Aguacate Hass,Guadalajara,Aguacate Hass - Primera,27.22,6.17,2.4,-4.17,-15.32,2026-11-28,sniim_gob_mx_cotizacion_real
-2026-11-27,Aguacate Hass,Monterrey,Aguacate Hass - Calidad extra,38.89,7.15,6.54,3.36,8.64,2026-11-28,sniim_gob_mx_cotizacion_real
-2026-11-27,Aguacate Hass,Morelia,Aguacate Hass - Primera,32.0,22.09,2.96,0.05,0.16,2026-11-28,sniim_gob_mx_cotizacion_real
-2026-11-27,Limón Mexicano,CDMX-Iztapalapa,Limón c/semilla # 5 - Primera,16.5,15.69,4.75,1.03,6.24,2026-11-28,sniim_gob_mx_cotizacion_real
-2026-11-27,Limón Mexicano,Colima,Limón c/semilla # 5 - Primera,21.0,1.93,0.73,9.55,45.48,2026-11-28,sniim_gob_mx_cotizacion_real
-2026-11-27,Limón Mexicano,Guadalajara,Limón c/semilla # 5 - Primera,21.67,13.9,2.4,8.55,39.46,2026-11-28,sniim_gob_mx_cotizacion_real
-2026-11-27,Limón Mexicano,Monterrey,Limón c/semilla # 5 - Primera,17.5,15.76,6.54,0.24,1.37,2026-11-28,sniim_gob_mx_cotizacion_real
-2026-11-27,Limón Mexicano,Morelia,Limón c/semilla # 5 - Primera,18.0,9.3,2.96,4.32,24.0,2026-11-28,sniim_gob_mx_cotizacion_real
-2026-11-27,Papaya Maradol,CDMX-Iztapalapa,Papaya Maradol - Primera,23.5,4.12,4.75,10.65,45.32,2026-11-28,sniim_gob_mx_cotizacion_real
-2026-11-27,Papaya Maradol,Colima,Papaya Maradol - Primera,18.0,6.52,0.73,9.17,50.94,2026-11-28,sniim_gob_mx_cotizacion_real
-2026-11-27,Papaya Maradol,Guadalajara,Papaya Maradol - Primera,21.0,3.58,2.4,10.5,50.0,2026-11-28,sniim_gob_mx_cotizacion_real
-2026-11-27,Papaya Maradol,Monterrey,Papaya Maradol - Primera,27.0,2.08,6.54,12.36,45.78,2026-11-28,sniim_gob_mx_cotizacion_real
-2026-11-27,Papaya Maradol,Morelia,Papaya Maradol - Primera,24.0,18.67,2.96,12.94,53.92,2026-11-28,sniim_gob_mx_cotizacion_real
-2026-11-27,Plátano Chiapas,CDMX-Iztapalapa,Plátano Chiapas - Primera,12.22,19.33,4.75,0.69,5.65,2026-11-28,sniim_gob_mx_cotizacion_real
-2026-11-27,Plátano Chiapas,Colima,Plátano Enano-Gigante Regional - Primera,17.0,6.67,0.73,9.49,55.82,2026-11-28,sniim_gob_mx_cotizacion_real
-2026-11-27,Plátano Chiapas,Guadalajara,Plátano Chiapas - Primera,23.06,3.69,2.4,13.88,60.19,2026-11-28,sniim_gob_mx_cotizacion_real
-2026-11-27,Plátano Chiapas,Monterrey,Plátano Chiapas - Primera,18.33,4.75,6.54,5.01,27.33,2026-11-28,sniim_gob_mx_cotizacion_real
-2026-11-27,Plátano Chiapas,Morelia,Plátano Tabasco - Primera,16.0,1.85,2.96,6.26,39.12,2026-11-28,sniim_gob_mx_cotizacion_real
+2026-11-27,Aguacate Hass,CDMX-Iztapalapa,Aguacate Hass - Primera,34.44,3.67,4.75,0.7,2.03,2026-11-29,sniim_gob_mx_cotizacion_real
+2026-11-27,Aguacate Hass,Colima,Aguacate Hass - Primera,52.0,2.0,0.73,22.28,42.85,2026-11-29,sniim_gob_mx_cotizacion_real
+2026-11-27,Aguacate Hass,Guadalajara,Aguacate Hass - Primera,27.22,6.17,2.4,-4.17,-15.32,2026-11-29,sniim_gob_mx_cotizacion_real
+2026-11-27,Aguacate Hass,Monterrey,Aguacate Hass - Calidad extra,38.89,7.15,6.54,3.36,8.64,2026-11-29,sniim_gob_mx_cotizacion_real
+2026-11-27,Aguacate Hass,Morelia,Aguacate Hass - Primera,32.0,22.09,2.96,0.05,0.16,2026-11-29,sniim_gob_mx_cotizacion_real
+2026-11-27,Limón Mexicano,CDMX-Iztapalapa,Limón c/semilla # 5 - Primera,16.5,15.69,4.75,1.03,6.24,2026-11-29,sniim_gob_mx_cotizacion_real
+2026-11-27,Limón Mexicano,Colima,Limón c/semilla # 5 - Primera,21.0,1.93,0.73,9.55,45.48,2026-11-29,sniim_gob_mx_cotizacion_real
+2026-11-27,Limón Mexicano,Guadalajara,Limón c/semilla # 5 - Primera,21.67,13.9,2.4,8.55,39.46,2026-11-29,sniim_gob_mx_cotizacion_real
+2026-11-27,Limón Mexicano,Monterrey,Limón c/semilla # 5 - Primera,17.5,15.76,6.54,0.24,1.37,2026-11-29,sniim_gob_mx_cotizacion_real
+2026-11-27,Limón Mexicano,Morelia,Limón c/semilla # 5 - Primera,18.0,9.3,2.96,4.32,24.0,2026-11-29,sniim_gob_mx_cotizacion_real
+2026-11-27,Papaya Maradol,CDMX-Iztapalapa,Papaya Maradol - Primera,23.5,4.12,4.75,10.65,45.32,2026-11-29,sniim_gob_mx_cotizacion_real
+2026-11-27,Papaya Maradol,Colima,Papaya Maradol - Primera,18.0,6.52,0.73,9.17,50.94,2026-11-29,sniim_gob_mx_cotizacion_real
+2026-11-27,Papaya Maradol,Guadalajara,Papaya Maradol - Primera,21.0,3.58,2.4,10.5,50.0,2026-11-29,sniim_gob_mx_cotizacion_real
+2026-11-27,Papaya Maradol,Monterrey,Papaya Maradol - Primera,27.0,2.08,6.54,12.36,45.78,2026-11-29,sniim_gob_mx_cotizacion_real
+2026-11-27,Papaya Maradol,Morelia,Papaya Maradol - Primera,24.0,18.67,2.96,12.94,53.92,2026-11-29,sniim_gob_mx_cotizacion_real
+2026-11-27,Plátano Chiapas,CDMX-Iztapalapa,Plátano Chiapas - Primera,12.22,19.33,4.75,0.69,5.65,2026-11-29,sniim_gob_mx_cotizacion_real
+2026-11-27,Plátano Chiapas,Colima,Plátano Enano-Gigante Regional - Primera,17.0,6.67,0.73,9.49,55.82,2026-11-29,sniim_gob_mx_cotizacion_real
+2026-11-27,Plátano Chiapas,Guadalajara,Plátano Chiapas - Primera,23.06,3.69,2.4,13.88,60.19,2026-11-29,sniim_gob_mx_cotizacion_real
+2026-11-27,Plátano Chiapas,Monterrey,Plátano Chiapas - Primera,18.33,4.75,6.54,5.01,27.33,2026-11-29,sniim_gob_mx_cotizacion_real
+2026-11-27,Plátano Chiapas,Morelia,Plátano Tabasco - Primera,16.0,1.85,2.96,6.26,39.12,2026-11-29,sniim_gob_mx_cotizacion_real

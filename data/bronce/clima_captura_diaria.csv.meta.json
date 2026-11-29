@@ -2,8 +2,8 @@
   "archivo": "clima_captura_diaria.csv",
   "ruta_relativa": "data/bronce/clima_captura_diaria.csv",
   "algoritmo_hash": "SHA-256",
-  "hash_sha256": "a14081c4384a26c1786ca81f71733e87a4ebff4af963b754a8518f16268dd0b1",
-  "tamano_bytes": 15342,
-  "timestamp_captura": "2026-11-28T16:41:25.686664+00:00",
+  "hash_sha256": "ebb774dc8a0f92db7480ba4de6999a8ad1ba5b3fa4d61c6651f3ceddcfb1a814",
+  "tamano_bytes": 16313,
+  "timestamp_captura": "2026-11-29T16:47:10.783622+00:00",
   "fuente_origen": "open_meteo_forecast_api"
 }
