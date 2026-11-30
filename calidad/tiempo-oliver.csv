@@ -17,3 +17,6 @@ fecha,inicio,fin,interrupcion_min,fase,actividad
 2026-11-23,17:00,20:15,15,Codificación,Implementacion y ejecucion de laboratorio/E3_multivariado_pca_manova.ipynb con Scree Plot Biplot y contrastes Wilks Pillai Hotelling Roy
 2026-11-24,16:30,18:50,10,Pruebas,Verificacion de supuestos multivariados correlacion de Bartlett y revision cruzada del dataset curado agropulse_colima_curado.csv
 2026-11-25,10:30,13:00,10,Postmortem,Integracion de hallazgos estadisticos multivariados y evidencia de benchmark en docs/E3/ENTREGA.md y docs/relatoria-E3.md
+2026-11-28,16:30,19:15,10,Codificación,Alineacion y re-ejecucion completa de notebooks E1 E2 y E3 sobre N=960 registros reales y redaccion de reporte_inteligencia.md
+2026-11-29,10:00,13:00,10,Revisión,Auditoria final ISO/IEC 25010 e ISO/IEC 25012 como Quality Lead E4 con calculo acumulado MTBF MTTR Disponibilidad 99.92 por ciento y Sello TDL
+2026-11-29,16:00,18:30,10,Postmortem,Redaccion de guion cronometrado de 7 minutos banco de 12 preguntas del jurado docs/E4/ENTREGA.md y docs/relatoria-E4.md
