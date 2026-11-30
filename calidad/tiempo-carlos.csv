@@ -20,3 +20,5 @@ fecha,inicio,fin,interrupcion_min,fase,actividad
 2026-11-26,15:00,18:20,15,Codificación,Expansion estatal a los 10 municipios de Colima y 5 plazas SNIIM sin truncamiento ruteo carretero real OSRM de 60 rutas y motor_brokerage.py de kilaje libre
 2026-11-26,18:30,20:45,10,Codificación,Diseno e implementacion de tablero/vistas_productor.py en lenguaje claro con calculo en rejas de 20 kg semaforo agricola y verificacion de comercios reales OSM
 2026-11-27,13:00,14:25,5,Pruebas,Sincronizacion con origin/main correccion de data/publicado en captura_diaria.yml actualizacion de README y datasheet y validacion integral 15 pruebas pytest
+2026-11-28,16:00,19:10,10,Codificación,Maquetacion programatica de docs/reporte-final.pdf con graficas reales incrustadas manual de reproduccion y blindaje binario en gitattributes
+2026-11-29,16:00,18:45,10,Pruebas,Generacion de presentacion 16x9 para Demo Day implementacion de tests/test_entrega_e4.py y validacion integral ruff pytest pip-audit

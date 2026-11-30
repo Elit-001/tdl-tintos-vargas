@@ -6,4 +6,6 @@
 *.md text eol=lf
 *.yml text eol=lf
 *.parquet binary
+*.pdf binary
+*.pptx binary
 
