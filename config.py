@@ -79,7 +79,7 @@ USER_AGENT_ACADEMICO: str = (
 )
 PAUSA_MINIMA_SEGUNDOS: float = 1.5
 MAX_REINTENTOS_HTTP: int = 3
-TIMEOUT_HTTP_SEGUNDOS: int = 20
+TIMEOUT_HTTP_SEGUNDOS: int = 45
 
 # ==============================================================================
 # 4. PARÁMETROS DE FUENTES REALES (OPEN-METEO, SNIIM OFICIAL Y OSRM/OSM)

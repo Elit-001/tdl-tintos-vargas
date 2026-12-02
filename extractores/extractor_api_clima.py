@@ -40,7 +40,10 @@ def consultar_json_clima(
     for intento in range(1, MAX_REINTENTOS_HTTP + 1):
         try:
             respuesta = requests.get(
-                url, params=parametros, headers=cabeceras, timeout=TIMEOUT_HTTP_SEGUNDOS
+                url,
+                params=parametros,
+                headers=cabeceras,
+                timeout=max(TIMEOUT_HTTP_SEGUNDOS, 45),
             )
             respuesta.raise_for_status()
             time.sleep(0.3)
