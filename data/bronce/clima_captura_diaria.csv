@@ -166,3 +166,83 @@ fecha,zona_agricola,latitud,longitud,temperatura_max_c,temperatura_media_c,preci
 2026-11-29,Minatitlán,19.3858,-104.0575,26.9,19.7,0.0,3.6,75,2026-11-29,open_meteo_forecast_api
 2026-11-29,Tecomán,18.9142,-103.8753,27.8,23.3,0.0,3.81,72,2026-11-29,open_meteo_forecast_api
 2026-11-29,Villa de Álvarez,19.2669,-103.7369,27.3,20.8,0.0,3.67,70,2026-11-29,open_meteo_forecast_api
+2026-12-03,Armería,18.9378,-103.9644,30.8,25.3,0.0,3.67,82,2026-12-11,open_meteo_forecast_api
+2026-12-03,Colima,19.2433,-103.7247,28.7,23.3,0.0,3.58,77,2026-12-11,open_meteo_forecast_api
+2026-12-03,Comala,19.3264,-103.7594,26.7,22.2,0.0,3.44,70,2026-12-11,open_meteo_forecast_api
+2026-12-03,Coquimatlán,19.2058,-103.8092,29.6,23.6,0.0,3.57,78,2026-12-11,open_meteo_forecast_api
+2026-12-03,Cuauhtémoc,19.3286,-103.6028,24.5,20.5,0.1,3.25,73,2026-12-11,open_meteo_forecast_api
+2026-12-03,Ixtlahuacán,19.0019,-103.7364,31.6,25.4,0.0,3.67,82,2026-12-11,open_meteo_forecast_api
+2026-12-03,Manzanillo,19.0522,-104.3158,29.3,25.6,0.0,3.74,76,2026-12-11,open_meteo_forecast_api
+2026-12-03,Minatitlán,19.3858,-104.0575,27.4,21.6,0.0,3.74,68,2026-12-11,open_meteo_forecast_api
+2026-12-03,Tecomán,18.9142,-103.8753,30.2,25.9,0.0,3.62,83,2026-12-11,open_meteo_forecast_api
+2026-12-03,Villa de Álvarez,19.2669,-103.7369,27.3,22.8,0.0,3.48,70,2026-12-11,open_meteo_forecast_api
+2026-12-04,Armería,18.9378,-103.9644,29.9,24.6,0.0,3.58,85,2026-12-11,open_meteo_forecast_api
+2026-12-04,Colima,19.2433,-103.7247,29.2,23.6,0.0,3.7,76,2026-12-11,open_meteo_forecast_api
+2026-12-04,Comala,19.3264,-103.7594,27.5,22.8,0.0,3.6,70,2026-12-11,open_meteo_forecast_api
+2026-12-04,Coquimatlán,19.2058,-103.8092,30.1,23.8,0.0,3.62,76,2026-12-11,open_meteo_forecast_api
+2026-12-04,Cuauhtémoc,19.3286,-103.6028,25.8,21.1,0.0,3.62,70,2026-12-11,open_meteo_forecast_api
+2026-12-04,Ixtlahuacán,19.0019,-103.7364,30.4,24.6,0.0,3.59,85,2026-12-11,open_meteo_forecast_api
+2026-12-04,Manzanillo,19.0522,-104.3158,28.8,25.1,0.0,3.71,78,2026-12-11,open_meteo_forecast_api
+2026-12-04,Minatitlán,19.3858,-104.0575,27.7,21.6,0.0,3.64,76,2026-12-11,open_meteo_forecast_api
+2026-12-04,Tecomán,18.9142,-103.8753,28.6,25.0,0.0,3.54,85,2026-12-11,open_meteo_forecast_api
+2026-12-04,Villa de Álvarez,19.2669,-103.7369,28.1,23.4,0.0,3.64,70,2026-12-11,open_meteo_forecast_api
+2026-12-05,Armería,18.9378,-103.9644,29.9,24.4,0.0,3.6,84,2026-12-11,open_meteo_forecast_api
+2026-12-05,Colima,19.2433,-103.7247,29.8,23.8,0.0,3.71,71,2026-12-11,open_meteo_forecast_api
+2026-12-05,Comala,19.3264,-103.7594,28.3,23.0,0.0,3.64,63,2026-12-11,open_meteo_forecast_api
+2026-12-05,Coquimatlán,19.2058,-103.8092,31.1,24.2,0.0,3.62,70,2026-12-11,open_meteo_forecast_api
+2026-12-05,Cuauhtémoc,19.3286,-103.6028,26.4,21.5,0.0,3.91,57,2026-12-11,open_meteo_forecast_api
+2026-12-05,Ixtlahuacán,19.0019,-103.7364,30.3,24.4,0.0,3.57,85,2026-12-11,open_meteo_forecast_api
+2026-12-05,Manzanillo,19.0522,-104.3158,29.3,24.8,0.0,3.71,75,2026-12-11,open_meteo_forecast_api
+2026-12-05,Minatitlán,19.3858,-104.0575,28.8,22.0,0.0,3.8,73,2026-12-11,open_meteo_forecast_api
+2026-12-05,Tecomán,18.9142,-103.8753,29.1,24.9,0.0,3.56,83,2026-12-11,open_meteo_forecast_api
+2026-12-05,Villa de Álvarez,19.2669,-103.7369,28.9,23.6,0.0,3.67,63,2026-12-11,open_meteo_forecast_api
+2026-12-06,Armería,18.9378,-103.9644,31.9,24.9,0.0,3.88,75,2026-12-11,open_meteo_forecast_api
+2026-12-06,Colima,19.2433,-103.7247,29.9,23.5,0.0,3.92,65,2026-12-11,open_meteo_forecast_api
+2026-12-06,Comala,19.3264,-103.7594,28.2,22.6,0.0,3.91,58,2026-12-11,open_meteo_forecast_api
+2026-12-06,Coquimatlán,19.2058,-103.8092,31.0,23.3,0.0,3.73,68,2026-12-11,open_meteo_forecast_api
+2026-12-06,Cuauhtémoc,19.3286,-103.6028,25.8,21.5,0.0,3.87,55,2026-12-11,open_meteo_forecast_api
+2026-12-06,Ixtlahuacán,19.0019,-103.7364,32.4,25.1,0.0,3.88,73,2026-12-11,open_meteo_forecast_api
+2026-12-06,Manzanillo,19.0522,-104.3158,30.2,24.9,0.0,4.04,66,2026-12-11,open_meteo_forecast_api
+2026-12-06,Minatitlán,19.3858,-104.0575,29.0,21.7,0.0,3.86,67,2026-12-11,open_meteo_forecast_api
+2026-12-06,Tecomán,18.9142,-103.8753,30.1,25.1,0.0,3.75,78,2026-12-11,open_meteo_forecast_api
+2026-12-06,Villa de Álvarez,19.2669,-103.7369,28.9,23.2,0.0,3.95,58,2026-12-11,open_meteo_forecast_api
+2026-12-07,Armería,18.9378,-103.9644,31.3,25.1,0.0,4.12,71,2026-12-11,open_meteo_forecast_api
+2026-12-07,Colima,19.2433,-103.7247,30.3,23.4,0.0,3.97,65,2026-12-11,open_meteo_forecast_api
+2026-12-07,Comala,19.3264,-103.7594,28.5,22.8,0.0,3.98,58,2026-12-11,open_meteo_forecast_api
+2026-12-07,Coquimatlán,19.2058,-103.8092,31.2,23.5,0.0,3.76,68,2026-12-11,open_meteo_forecast_api
+2026-12-07,Cuauhtémoc,19.3286,-103.6028,26.8,21.9,0.0,3.96,53,2026-12-11,open_meteo_forecast_api
+2026-12-07,Ixtlahuacán,19.0019,-103.7364,32.0,25.1,0.0,3.97,68,2026-12-11,open_meteo_forecast_api
+2026-12-07,Manzanillo,19.0522,-104.3158,31.1,25.7,0.0,4.1,61,2026-12-11,open_meteo_forecast_api
+2026-12-07,Minatitlán,19.3858,-104.0575,28.8,22.0,0.0,3.85,69,2026-12-11,open_meteo_forecast_api
+2026-12-07,Tecomán,18.9142,-103.8753,30.3,25.3,0.0,3.92,72,2026-12-11,open_meteo_forecast_api
+2026-12-07,Villa de Álvarez,19.2669,-103.7369,29.2,23.4,0.0,4.02,58,2026-12-11,open_meteo_forecast_api
+2026-12-08,Armería,18.9378,-103.9644,32.5,25.3,0.0,4.01,74,2026-12-11,open_meteo_forecast_api
+2026-12-08,Colima,19.2433,-103.7247,31.0,24.1,0.0,3.97,65,2026-12-11,open_meteo_forecast_api
+2026-12-08,Comala,19.3264,-103.7594,29.3,23.4,0.0,3.85,60,2026-12-11,open_meteo_forecast_api
+2026-12-08,Coquimatlán,19.2058,-103.8092,32.0,24.1,0.0,3.78,69,2026-12-11,open_meteo_forecast_api
+2026-12-08,Cuauhtémoc,19.3286,-103.6028,27.0,22.2,0.0,3.83,58,2026-12-11,open_meteo_forecast_api
+2026-12-08,Ixtlahuacán,19.0019,-103.7364,33.1,25.3,0.0,3.9,72,2026-12-11,open_meteo_forecast_api
+2026-12-08,Manzanillo,19.0522,-104.3158,30.7,26.0,0.0,3.99,69,2026-12-11,open_meteo_forecast_api
+2026-12-08,Minatitlán,19.3858,-104.0575,29.3,22.8,0.0,3.83,66,2026-12-11,open_meteo_forecast_api
+2026-12-08,Tecomán,18.9142,-103.8753,30.7,25.5,0.0,3.82,76,2026-12-11,open_meteo_forecast_api
+2026-12-08,Villa de Álvarez,19.2669,-103.7369,29.9,24.0,0.0,3.89,60,2026-12-11,open_meteo_forecast_api
+2026-12-09,Armería,18.9378,-103.9644,33.4,26.1,0.0,4.1,73,2026-12-11,open_meteo_forecast_api
+2026-12-09,Colima,19.2433,-103.7247,31.6,24.9,0.0,4.02,64,2026-12-11,open_meteo_forecast_api
+2026-12-09,Comala,19.3264,-103.7594,30.1,24.2,0.0,4.01,56,2026-12-11,open_meteo_forecast_api
+2026-12-09,Coquimatlán,19.2058,-103.8092,32.6,25.0,0.0,3.76,69,2026-12-11,open_meteo_forecast_api
+2026-12-09,Cuauhtémoc,19.3286,-103.6028,27.3,22.6,0.0,3.85,59,2026-12-11,open_meteo_forecast_api
+2026-12-09,Ixtlahuacán,19.0019,-103.7364,34.5,26.1,0.0,3.99,71,2026-12-11,open_meteo_forecast_api
+2026-12-09,Manzanillo,19.0522,-104.3158,31.3,26.4,0.0,4.0,67,2026-12-11,open_meteo_forecast_api
+2026-12-09,Minatitlán,19.3858,-104.0575,30.1,23.1,0.0,3.9,68,2026-12-11,open_meteo_forecast_api
+2026-12-09,Tecomán,18.9142,-103.8753,32.0,26.2,0.0,3.89,76,2026-12-11,open_meteo_forecast_api
+2026-12-09,Villa de Álvarez,19.2669,-103.7369,30.7,24.8,0.0,4.05,56,2026-12-11,open_meteo_forecast_api
+2026-12-10,Armería,18.9378,-103.9644,30.5,25.4,0.0,3.67,80,2026-12-11,open_meteo_forecast_api
+2026-12-10,Colima,19.2433,-103.7247,31.9,24.7,0.0,3.92,69,2026-12-11,open_meteo_forecast_api
+2026-12-10,Comala,19.3264,-103.7594,30.4,23.9,0.0,3.82,63,2026-12-11,open_meteo_forecast_api
+2026-12-10,Coquimatlán,19.2058,-103.8092,32.6,24.5,0.0,3.73,74,2026-12-11,open_meteo_forecast_api
+2026-12-10,Cuauhtémoc,19.3286,-103.6028,28.4,22.8,0.0,3.69,62,2026-12-11,open_meteo_forecast_api
+2026-12-10,Ixtlahuacán,19.0019,-103.7364,32.0,25.2,0.0,3.71,79,2026-12-11,open_meteo_forecast_api
+2026-12-10,Manzanillo,19.0522,-104.3158,29.6,26.0,0.0,3.69,74,2026-12-11,open_meteo_forecast_api
+2026-12-10,Minatitlán,19.3858,-104.0575,30.1,23.3,0.0,3.86,68,2026-12-11,open_meteo_forecast_api
+2026-12-10,Tecomán,18.9142,-103.8753,29.0,25.5,0.0,3.53,82,2026-12-11,open_meteo_forecast_api
+2026-12-10,Villa de Álvarez,19.2669,-103.7369,31.0,24.5,0.0,3.85,63,2026-12-11,open_meteo_forecast_api

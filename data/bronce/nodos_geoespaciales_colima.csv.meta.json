@@ -2,8 +2,8 @@
   "archivo": "nodos_geoespaciales_colima.csv",
   "ruta_relativa": "data/bronce/nodos_geoespaciales_colima.csv",
   "algoritmo_hash": "SHA-256",
-  "hash_sha256": "473e3e3b631c9b506e1b28cedd4e9d16608f953e52b4c2e1832beb7284afbfb6",
+  "hash_sha256": "8bce48d51e8200f8a4d4f0c0aac346ffa42a72d81c29ab7401b5a91dbca45cf3",
   "tamano_bytes": 2361,
-  "timestamp_captura": "2026-11-29T16:49:53.931450+00:00",
+  "timestamp_captura": "2026-12-11T01:17:07.064453+00:00",
   "fuente_origen": "osm_catalogo_estatal_colima"
 }

@@ -2,8 +2,8 @@
   "archivo": "precios_agro_historico_mensual.csv",
   "ruta_relativa": "data/bronce/precios_agro_historico_mensual.csv",
   "algoritmo_hash": "SHA-256",
-  "hash_sha256": "58ad4bf010da7bf2bef9afb30cc11a055dd83278f5da8c4c58d39b39ca7a43a2",
+  "hash_sha256": "d4aa4c4590a330e6d15a6dda9a918366ede6d9e20370d60f2a8d14b618bf2f27",
   "tamano_bytes": 123065,
-  "timestamp_captura": "2026-11-29T16:49:53.032066+00:00",
+  "timestamp_captura": "2026-12-11T01:17:06.657478+00:00",
   "fuente_origen": "sniim_gob_mx_historico_real"
 }
