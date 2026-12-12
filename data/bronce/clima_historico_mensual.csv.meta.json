@@ -2,8 +2,8 @@
   "archivo": "clima_historico_mensual.csv",
   "ruta_relativa": "data/bronce/clima_historico_mensual.csv",
   "algoritmo_hash": "SHA-256",
-  "hash_sha256": "2781a67866082b634b717187c306e2b3ea39056f0922fa5a073cd526c440a1b9",
+  "hash_sha256": "7b65cc8bbed7b0044a81452ff799ae771cf5372097068c103b6f36f1f8a5a662",
   "tamano_bytes": 46452,
-  "timestamp_captura": "2026-12-11T01:15:10.980642+00:00",
+  "timestamp_captura": "2026-12-12T23:45:47.158494+00:00",
   "fuente_origen": "open_meteo_archive_api"
 }

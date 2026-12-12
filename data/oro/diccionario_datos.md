@@ -35,7 +35,7 @@
 | `precipitacion_acumulada_mm` | `float64` | Milímetros (mm) | 100.0% | [0.00, 385.91] (media=74.62) | Lluvia acumulada mensual |
 | `evapotranspiracion_mm` | `float64` | Milímetros (mm) | 100.0% | [102.26, 194.65] (media=134.50) | Evapotranspiración FAO ET0 acumulada |
 | `humedad_relativa_pct` | `float64` | Porcentaje (%) | 100.0% | [41.07, 90.10] (media=74.20) | Humedad relativa media mensual |
-| `fecha_captura_clima` | `str` | Escala [0, 1] / Metadato | 100.0% | Valores: 2026-12-11 | Indicador o atributo (fecha_captura_clima) |
+| `fecha_captura_clima` | `str` | Escala [0, 1] / Metadato | 100.0% | Valores: 2026-12-12 | Indicador o atributo (fecha_captura_clima) |
 | `fuente_origen_clima` | `str` | Escala [0, 1] / Metadato | 100.0% | Valores: open_meteo_archive_api | Indicador o atributo (fuente_origen_clima) |
 | `es_atipico_clima` | `bool` | Escala [0, 1] / Metadato | 100.0% | Valores: False, True | Indicador o atributo (es_atipico_clima) |
 | `temperatura_max_c_norm` | `float64` | Escala [0, 1] / Metadato | 100.0% | [0.00, 1.00] (media=0.42) | Indicador o atributo (temperatura_max_c_norm) |
@@ -43,7 +43,7 @@
 | `precipitacion_acumulada_mm_norm` | `float64` | Escala [0, 1] / Metadato | 100.0% | [0.00, 1.00] (media=0.24) | Indicador o atributo (precipitacion_acumulada_mm_norm) |
 | `evapotranspiracion_mm_norm` | `float64` | Escala [0, 1] / Metadato | 100.0% | [0.00, 1.00] (media=0.42) | Indicador o atributo (evapotranspiracion_mm_norm) |
 | `humedad_relativa_pct_norm` | `float64` | Escala [0, 1] / Metadato | 100.0% | [0.00, 1.00] (media=0.52) | Indicador o atributo (humedad_relativa_pct_norm) |
-| `linaje_sha256_clima_bronce` | `str` | Escala [0, 1] / Metadato | 100.0% | Valores: 2781a67866082b634b717187c306e2b3ea39056f0922fa5a073cd526c440a1b9 | Indicador o atributo (linaje_sha256_clima_bronce) |
+| `linaje_sha256_clima_bronce` | `str` | Escala [0, 1] / Metadato | 100.0% | Valores: 7b65cc8bbed7b0044a81452ff799ae771cf5372097068c103b6f36f1f8a5a662 | Indicador o atributo (linaje_sha256_clima_bronce) |
 | `linaje_id_registro` | `str` | Identificador único | 100.0% | Valores: ORO-ANL-00001, ORO-ANL-00002, ORO-ANL-00003 | ID determinista del registro en Oro |
 | `linaje_archivo_bronce` | `str` | Nombre de archivo | 100.0% | Valores: precios_agro_historico_mensual.csv | Archivo origen en data/bronce/ |
 | `linaje_sha256_bronce` | `str` | Hash SHA-256 (64 hex) | 100.0% | Valores: d4aa4c4590a330e6d15a6dda9a918366ede6d9e20370d60f2a8d14b618bf2f27 | Firma criptográfica desde .meta.json |
@@ -78,8 +78,8 @@
 | `es_ruta_optima` | `bool` | Escala [0, 1] / Metadato | 100.0% | Valores: False, True | Indicador o atributo (es_ruta_optima) |
 | `linaje_id_registro` | `str` | Identificador único | 100.0% | Valores: GEO-E2-00001, GEO-E2-00002, GEO-E2-00003 | ID determinista del registro en Oro |
 | `linaje_archivo_bronce` | `str` | Nombre de archivo | 100.0% | Valores: nodos_geoespaciales_colima.csv | Archivo origen en data/bronce/ |
-| `linaje_sha256_bronce` | `str` | Hash SHA-256 (64 hex) | 100.0% | Valores: 8bce48d51e8200f8a4d4f0c0aac346ffa42a72d81c29ab7401b5a91dbca45cf3 | Firma criptográfica desde .meta.json |
-| `linaje_fecha_ingesta_utc` | `str` | ISO-8601 UTC | 100.0% | Valores: 2026-12-11T01:17:07.064453+00:00 | Timestamp de captura en Capa Bronce |
+| `linaje_sha256_bronce` | `str` | Hash SHA-256 (64 hex) | 100.0% | Valores: b926a5f6a065ac478aba0c1a89f6a88acd3d3541a7466bc572a43f8b4507e96a | Firma criptográfica desde .meta.json |
+| `linaje_fecha_ingesta_utc` | `str` | ISO-8601 UTC | 100.0% | Valores: 2026-12-12T23:47:17.190292+00:00 | Timestamp de captura en Capa Bronce |
 | `linaje_fuente` | `str` | Texto identificador | 100.0% | Valores: osm_catalogo_estatal_colima | Fuente de extracción verificada |
 
 ## 3. Dataset Curado Abierto para Terceros (E3): `data/publicado/agropulse_colima_curado.csv`
@@ -107,7 +107,7 @@
 | `distancia_vial_optima_km` | `float64` | Kilómetros (km) | 100.0% | [1.84, 13.44] (media=9.78) | Distancia vial UTM 13N óptima |
 | `flete_local_400kg_mxn_kg` | `float64` | MXN / kg | 100.0% | [0.17, 0.39] (media=0.30) | Costo logístico local en pool de 400 kg |
 | `spread_brokerage_colima_mxn_kg` | `float64` | MXN / kg | 100.0% | [3.48, 11.83] (media=5.82) | Margen neto B2B local optimizado |
-| `linaje_sha256_clima_bronce` | `str` | Escala [0, 1] / Metadato | 100.0% | Valores: 2781a67866082b634b717187c306e2b3ea39056f0922fa5a073cd526c440a1b9 | Indicador o atributo (linaje_sha256_clima_bronce) |
+| `linaje_sha256_clima_bronce` | `str` | Escala [0, 1] / Metadato | 100.0% | Valores: 7b65cc8bbed7b0044a81452ff799ae771cf5372097068c103b6f36f1f8a5a662 | Indicador o atributo (linaje_sha256_clima_bronce) |
 | `linaje_id_registro` | `str` | Identificador único | 100.0% | Valores: PUB-E3-00001, PUB-E3-00002, PUB-E3-00003 | ID determinista del registro en Oro |
 | `linaje_archivo_bronce` | `str` | Nombre de archivo | 100.0% | Valores: precios_agro_historico_mensual.csv | Archivo origen en data/bronce/ |
 | `linaje_sha256_bronce` | `str` | Hash SHA-256 (64 hex) | 100.0% | Valores: d4aa4c4590a330e6d15a6dda9a918366ede6d9e20370d60f2a8d14b618bf2f27 | Firma criptográfica desde .meta.json |

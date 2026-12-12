@@ -65,3 +65,6 @@ timestamp_inicio,timestamp_fin,fuente,estado,registros_obtenidos,tiempo_segundos
 2026-12-11T01:12:09.320142+00:00,2026-12-11T01:15:10.982574+00:00,api_open_meteo_clima,EXITOSO,727,181.662,
 2026-12-11T01:15:10.982715+00:00,2026-12-11T01:17:06.658696+00:00,web_sniim_precios,EXITOSO,1020,115.676,
 2026-12-11T01:17:06.658852+00:00,2026-12-11T01:17:07.065160+00:00,api_osm_geoespacial,EXITOSO,16,0.406,
+2026-12-12T23:45:29.555581+00:00,2026-12-12T23:45:47.160430+00:00,api_open_meteo_clima,EXITOSO,747,17.605,
+2026-12-12T23:45:47.160561+00:00,2026-12-12T23:47:16.593755+00:00,web_sniim_precios,EXITOSO,1020,89.433,Cache real conservado ante caida SNIIM: Fallo tras 3 intentos en http://www.economia-sniim.gob.mx/nuevo/Consultas/MercadosNacionales/PreciosDeMercado/Agricolas/ResultadosConsultaFechaFrutasYHortalizas.aspx: 503 Server Error: Service Unavailable for url: http://www.economia-sniim.gob.mx/nuevo/Consultas/MercadosNacionales/PreciosDeMercado/Agricolas/ResultadosConsultaFechaFrutasYHortalizas.aspx?fechaInicio=01%2F01%2F2026&fechaFinal=12%2F12%2F2026&ProductoId=732&OrigenId=-1&Origen=Todos&DestinoId=160&Destino=Morelia&PreciosPorId=2&RegistrosPorPagina=1500
+2026-12-12T23:47:16.593890+00:00,2026-12-12T23:47:17.191035+00:00,api_osm_geoespacial,EXITOSO,16,0.597,
